@@ -7,6 +7,8 @@ const __filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(__filename)
 
 const nextConfig: NextConfig = {
+  // The Dockerfile runs what this produces: the server with only the files it needs.
+  output: 'standalone',
   images: {
     localPatterns: [
       {

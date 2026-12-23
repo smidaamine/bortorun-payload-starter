@@ -3,8 +3,7 @@
 [Payload](https://payloadcms.com) 3 with MongoDB: an admin panel at `/admin`, a
 REST and GraphQL API under `/api`, two collections (`users`, `media`) and a
 blank front page. It is Payload's own blank template with real package
-versions, a lock file and no Dockerfile, so that it builds from the
-repository as it is.
+versions, a lock file and a Dockerfile that builds it as it is.
 
 ## On bortorun
 
